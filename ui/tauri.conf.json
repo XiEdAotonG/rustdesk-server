@@ -7,7 +7,7 @@
     "withGlobalTauri": true
   },
   "package": {
-    "productName": "rustdesk_server",
+    "productName": "libraRD-server",
     "version": "0.1.2"
   },
   "tauri": {
@@ -81,7 +81,7 @@
         "fullscreen": false,
         "height": 600,
         "resizable": true,
-        "title": "RustDesk Server",
+        "title": "libraRD-server",
         "width": 980
       }
     ]

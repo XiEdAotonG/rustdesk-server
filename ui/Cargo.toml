@@ -1,7 +1,7 @@
 [package]
-name = "rustdesk_server"
+name = "libraRD-server"
 version = "0.1.2"
-description = "rustdesk server gui"
+description = "libraRD-server gui"
 authors = ["elilchen"]
 edition = "2021"
 
@@ -29,3 +29,6 @@ default = ["custom-protocol"]
 # this feature is used used for production builds where `devPath` points to the filesystem
 # DO NOT remove this
 custom-protocol = ["tauri/custom-protocol"]
+
+[lib]
+name = "libra_rd_server"
